@@ -6,13 +6,17 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "www.npmjs.com",
+      "server": "104.25.240.209",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
         "server_name": "xx.jimobenpao.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -25,17 +29,16 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "server": "104.25.240.209",
+      "server": "www.npmjs.com",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
         "server_name": "xx.jimobenpao.com",
         "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "ws",
